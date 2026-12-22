@@ -22,6 +22,7 @@ logging.basicConfig(level=logging.INFO)
 
 # منابع عمومی کانفیگ
 SOURCES = [
+    "https://raw.githubusercontent.com/ALIILAPRO/MTProtoProxy/main/mtproto.txt",
     "https://raw.githubusercontent.com/ALIILAPRO/Proxy/main/socks5.txt",
 ]
 
